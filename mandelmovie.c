@@ -66,6 +66,6 @@ void create_movie(int processors, int threads){
     }
     while(wait(NULL)>0){} //wait for everything to finish
     if(getpid() == first){//create mp4 from the parent
-        system("ffmpeg -y -i images/image%d.jpeg mandel.mp4");
+        // system("ffmpeg -y -i images/image%d.jpeg mandel.mp4");
     }
 }
